@@ -1,8 +1,5 @@
 # Hi, I'm Dindin
-
 I’m a Web Designer and Developer with 10+ years of experience building clean, responsive, and high-performing websites. I create WordPress sites with Elementor, Divi, and GenerateBlocks, develop modern apps using Next.js and Supabase for real-time and scalable solutions, and design lightweight static sites with HTML, CSS, and JavaScript—always focusing on user-friendly design, optimized performance, and helping brands stand out online.
-
----
 
 ### Tech Stack
 
@@ -23,8 +20,6 @@ I’m a Web Designer and Developer with 10+ years of experience building clean, 
   <img src="https://img.shields.io/badge/Web_Hosting-FFF5EE?style=flat-square&logo=cloudflare&logoColor=F38020" />
   <img src="https://img.shields.io/badge/Version_Control-FFE8E6?style=flat-square&logo=git&logoColor=F05032" />
 </p>
-
----
 
 ### Contact
 
